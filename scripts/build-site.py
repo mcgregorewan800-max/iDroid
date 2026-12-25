@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Makes idroid.run from site/: what .github/workflows/site.yml publishes.
+"""Makes idroid.space from site/: what .github/workflows/site.yml publishes.
 
 A page in site/ is an index.html (site/index.html is /, site/devices/index.html is /devices/)
 that holds both of its languages: an element whose class is "en" or "zh" is in that language
@@ -50,7 +50,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "site"
-BASE = "https://idroid.run"
+BASE = "https://idroid.space"
 REPO = "tiann/iDroid"
 
 LANGS = ("en", "zh")
@@ -226,7 +226,7 @@ def head(page, lang, title, description):
         f'<meta name="twitter:description" content="{d}">',
         f'<meta name="twitter:image" content="{image}">',
         '<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">',
-        '<link rel="alternate" type="text/plain" href="https://idroid.run/llms.txt" title="iDroid for language models (llms.txt)">',
+        '<link rel="alternate" type="text/plain" href="https://idroid.space/llms.txt" title="iDroid for language models (llms.txt)">',
     ]
     if both:
         # A reader of Chinese comes to the Chinese page: by the language they chose here before,
@@ -482,7 +482,7 @@ def clear(out):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Makes idroid.run from site/.")
+    ap = argparse.ArgumentParser(description="Makes idroid.space from site/.")
     ap.add_argument("--out", default=str(ROOT / "build" / "site"))
     ap.add_argument("--releases", help="read GitHub's releases from this file instead of its API")
     ap.add_argument("--save-releases", help="write GitHub's releases to this file")

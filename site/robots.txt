@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://idroid.run/sitemap.xml
+Sitemap: https://idroid.space/sitemap.xml

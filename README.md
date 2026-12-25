@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://idroid.run/">Website</a> ·
+  <a href="https://idroid.space/">Website</a> ·
   <a href="https://github.com/tiann/iDroid/releases/latest">Download APK</a> ·
   <a href="https://youtube.com/shorts/Af5EwiU-crM">Demo Video</a> ·
   <a href="KNOWN-ISSUES.md">Known Issues</a> ·
@@ -39,7 +39,7 @@ Apple's other systems are built on the same kernel, so iDroid runs them too: see
 
 <p align="center">
   <a href="https://youtube.com/shorts/Af5EwiU-crM">Watch on YouTube Shorts: iOS 27.2 running on Android in an ordinary app</a>
-  · Interactive preview at <a href="https://idroid.run/">idroid.run</a>
+  · Interactive preview at <a href="https://idroid.space/">idroid.space</a>
 </p>
 
 ## Supported systems
